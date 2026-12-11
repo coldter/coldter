@@ -51,15 +51,15 @@ Trying to shrunk that in with my OCD... -->
 	<summary><b>ProgrammerHumor?</b></summary>
 	<br />
 <!-- programmer_humor_img starts -->
-<a href="https://www.reddit.com/r/ProgrammerHumor/comments/1ygpt58/icantcodeanymore/"><img max-height="400" width="350" src="https://i.redd.it/sou6oa7yaj6i1.png"></a>
+<a href="https://www.reddit.com/r/ProgrammerHumor/comments/1yhgu63/asyncjavascript/"><img max-height="400" width="350" src="https://i.redd.it/bptgt9gxzp6i1.png"></a>
 <!-- programmer_humor_img ends -->
 </details>
 
 <br />
 <!-- yearProgress starts -->
-⏳ Year progress ( ████████████████████████████▁▁ ) 94.00 %
+⏳ Year progress ( ████████████████████████████▁▁ ) 94.31 %
 
-⏰ Updated on Thu, 10 Dec 2026 02:41:44 GMT
+⏰ Updated on Fri, 11 Dec 2026 05:35:53 GMT
 
 <!-- yearProgress ends -->
 
