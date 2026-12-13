@@ -51,15 +51,15 @@ Trying to shrunk that in with my OCD... -->
 	<summary><b>ProgrammerHumor?</b></summary>
 	<br />
 <!-- programmer_humor_img starts -->
-<a href="https://www.reddit.com/r/ProgrammerHumor/comments/1yifrn6/isthismemeoutdated/"><img max-height="400" width="350" src="https://i.redd.it/93jcnf7gjy6i1.jpeg"></a>
+<a href="https://www.reddit.com/r/ProgrammerHumor/comments/1yjaiq2/pointersincbelike/"><img max-height="400" width="350" src="https://i.redd.it/crbaz10ma67i1.jpeg"></a>
 <!-- programmer_humor_img ends -->
 </details>
 
 <br />
 <!-- yearProgress starts -->
-⏳ Year progress ( ████████████████████████████▁▁ ) 94.58 %
+⏳ Year progress ( ████████████████████████████▁▁ ) 94.84 %
 
-⏰ Updated on Sat, 12 Dec 2026 05:33:26 GMT
+⏰ Updated on Sun, 13 Dec 2026 04:07:49 GMT
 
 <!-- yearProgress ends -->
 
